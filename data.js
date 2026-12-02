@@ -18,7 +18,7 @@ const SITE = {
   tel: '+13054321757',
   whatsapp: '13054321757',                 // digits only, country code first (used for wa.me links)
   email: 'info@miamivibeslimos.com',       // shown publicly in the footer and on the Terms / Privacy pages
-  bookingEmail: 'aperwez@ironworldfencing.com', // where quote-form requests are delivered (via formsubmit.co)
+  bookingEmail: 'info@miamivibeslimos.com',    // where quote-form requests are delivered (via formsubmit.co)
   instagram: 'https://instagram.com/miamivibes_limos',
   logo: 'images/logo-header.png',          // small copy of images/logo.png (the original from the old site)
 };
